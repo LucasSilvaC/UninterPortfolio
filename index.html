@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lucas Silva — Sobre</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar" aria-label="Navegação principal">
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Sobre</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="container" id="main-content">
+    <!-- Cabeçalho em duas colunas -->
+    <header class="profile card grid-2col" role="banner">
+      <div class="foto">
+        <img src="img/FotoPerfil.jfif" alt="Foto de Lucas Silva" class="img-circle" />
+      </div>
+      <div class="bio">
+        <h1>Lucas Silva De Camargo</h1>
+        <h2>Engenharia de Software — RU: 5186387</h2>
+        <p class="lead">
+          Moro em Monte Mor / SP. Sou estudante de Engenharia de Software com foco em
+          desenvolvimento FullStack e boas práticas de acessibilidade e Clean Architecture.
+        </p>
+      </div>
+    </header>
+
+    <!-- Interesses e habilidades lado a lado -->
+    <section class="grid-2col">
+      <div class="interests card" aria-labelledby="interesses-title">
+        <h3 id="interesses-title">Interesses</h3>
+        <p>Backend - Frontend - IA - Clean Architecture - Design Patterns</p>
+      </div>
+
+      <div class="skills card" aria-labelledby="skills-title">
+        <h3 id="skills-title">Habilidades</h3>
+        <ul class="skills-list">
+          <li>NextJS</li>
+          <li>Typescript</li>
+          <li>Git</li>
+          <li>Boas práticas de acessibilidade (WCAG)</li>
+          <li>Django Rest Framework</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer fixo mais limpo -->
+  <footer class="footer">
+    <p>By: Lucas Silva De Camargo — Engenharia de Software — Monte Mor/SP</p>
+  </footer>
+</body>
+</html>

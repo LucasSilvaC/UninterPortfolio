@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lucas Silva — Contato</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar" aria-label="Navegação principal">
+    <nav>
+      <ul>
+        <li><a href="index.html">Sobre</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="container">
+    <section class="contact card" aria-labelledby="contato-title">
+      <h1 id="contato-title">Contato</h1>
+      <p>Preencha o formulário abaixo ou entre em contato pelas minhas redes:</p>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Enviar</button>
+      </form>
+
+      <div class="social-media" style="margin-top:20px;">
+        <ul>
+          <li>
+            <a href="https://www.linkedin.com/in/lucas-silva-64a715269/" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/LucasSilvaC" target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="mailto:lucas.silva.cop67@gmail.com">
+              E-mail
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="card footer">
+      <p>By: Lucas Silva De Camargo — Engenharia de Software — Monte Mor/SP</p>
+    </footer>
+  </main>
+</body>
+</html>
